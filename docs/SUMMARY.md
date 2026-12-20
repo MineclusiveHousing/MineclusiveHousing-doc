@@ -21,9 +21,12 @@
 
 ## Features
 
+* [Housing Menu](features/housing-menu.md)
+* [Atlas](features/atlas.md)
 * [NPCs](npcs.md)
 * [Carpenter](carpenter.md)
 
 ## Add-ons
 
 * [FurnitureStudio](furniturestudio.md)
+* [Furniture store](add-ons/furniture-store.md)

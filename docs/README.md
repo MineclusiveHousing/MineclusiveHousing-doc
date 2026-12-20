@@ -6,17 +6,17 @@ Hypixel-style housing for your server. Every player gets their own island, built
 
 ## Compatibility
 
-| Requirement | Version |
-| --- | --- |
-| Server | Spigot **1.21.11** (tested). Paper builds of 1.21.11 should work but are not the tested platform. |
-| Java | **21** or newer |
-| Database | **MySQL** (8.x recommended): houses, settings and building are stored here. The database and tables are created for you. |
-| Cache | **Redis**: required; coordinates island slots and sessions |
-| Optional | **PlaceholderAPI** (`%housing_*%` placeholders), **Vault** + an economy plugin (paid plot upgrades) |
-| Add-on | **FurnitureStudio**: in-game furniture builder, needs MineclusiveHousing |
+| Requirement | Version                                                                                                                                                                  |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Server      | Spigot **1.21.11** or **26.1 and newer**, with the same jar. Tested on 1.21.11, 26.1.2, 26.2, 26.3 and 26.4.1. Paper builds should work but are not the tested platform. |
+| Java        | **21** or newer for 1.21.11, **25** for 26.x                                                                                                                             |
+| Database    | **MySQL** (8.x recommended): houses, settings and building are stored here. The database and tables are created for you.                                                 |
+| Cache       | **Redis**: required; coordinates island slots and sessions                                                                                                               |
+| Optional    | **PlaceholderAPI** (`%housing_*%` placeholders), **Vault** + an economy plugin (paid plot upgrades and furniture sets)                                                   |
+| Add-on      | **FurnitureStudio**: in-game furniture builder and store, needs MineclusiveHousing                                                                                       |
 
 {% hint style="warning" %}
-The plugin uses server internals (NMS) for fast island pasting, so it only runs on the Minecraft version it was built for: 1.21.11.
+The plugin uses server internals (NMS) for fast island pasting, so it only runs on the Minecraft versions above. On any other version it says so in the console and turns itself off.
 {% endhint %}
 
 ## Features
@@ -31,6 +31,8 @@ The plugin uses server internals (NMS) for fast island pasting, so it only runs 
 * **Travel menu**: browse open houses by most guests, weekly cookies, VIP, recommended or social, and filter by house tag.
 * **House tags**: Parkour, PvP, Hangout and more, so players find what they feel like doing.
 * **Cookies**: a weekly rating visitors give to houses they like.
+* **Atlas**: players report houses or players, reviewers watch a replay and give a verdict, and staff decide. See [Atlas](features/atlas.md).
+* **Furniture store**: sell furniture in sets, with showrooms and a seller menu (FurnitureStudio add-on). See [Furniture store](add-ons/furniture-store.md).
 * **Jukebox**: houses play Note Block Studio songs to everyone on the plot (VIP).
 * **Pro tools**: `//set`, `//walls`, `//copy`, `//cut`, `//paste`, `//undo` inside your own plot.
 * **Lobby NPCs**: skinned NPCs that open Browse Houses, My Houses or a random house.

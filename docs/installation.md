@@ -2,7 +2,7 @@
 
 ## 1. Requirements
 
-* A Spigot **1.21.11** server running **Java 21**
+* A Spigot server: **1.21.11** with **Java 21**, or **26.1 and newer** with **Java 25**. The same jar works on both.
 * A **MySQL** server and a user that can create databases (or a database your host made for you)
 * A **Redis** server (local is fine)
 * Optional: PlaceholderAPI, Vault with an economy plugin
@@ -56,8 +56,30 @@ Set `themes.default-theme` in `config.yml` to the theme new houses start with. T
 
 ## 5. Start and test
 
-Start the server, join, and run `/house`. You should get the My Houses menu and, after clicking a house, arrive on your island.
+Start the server and look at the console. A green message shows which server was found:
+
+```
+==================================================
+  Mineclusive Housing v<version>
+  [+] Detected: Spigot 26.4.1 server
+  [+] Loaded: support for 26.x
+==================================================
+```
+
+A red `[X] Detected` line means your server version is not supported. The plugin then turns itself off.
+
+Join and run `/house`. You should get the My Houses menu and, after clicking a house, arrive on your island.
 
 {% hint style="info" %}
 Restart the server after replacing a jar. `/reload` and `/housing reload` do not load new plugin code, and SkinsRestorer and similar plugins do not support `/reload` at all.
 {% endhint %}
+
+## Moving a server from 1.21.11 to 26.x
+
+{% hint style="danger" %}
+**This cannot be undone.** The server converts its worlds. Back up the whole server folder and the database first.
+{% endhint %}
+
+Your themes keep working. Opening one in the theme editor copies it to the new world layout used by 26.x.
+
+Going the other way has limits: a theme that was only saved on a 26.x server can be used for houses on 1.21.11 if all its blocks exist there, but it can't be opened in the editor.

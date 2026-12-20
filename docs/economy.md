@@ -1,6 +1,6 @@
 # Economy
 
-MineclusiveHousing uses **Vault** for paid upgrades. Vault is optional: without it everything works, and paid upgrades say purchases are unavailable.
+MineclusiveHousing uses **Vault** for paid plot upgrades and paid furniture sets. Vault is optional: without it everything else works, and paid things say purchases are unavailable.
 
 ## Plot size upgrades
 
@@ -21,6 +21,15 @@ plot:
 * The money is taken through Vault from your economy plugin (EssentialsX, CMI and so on).
 * Plot size belongs to the **house**, not the theme, so it stays when the owner changes theme.
 * Sizes only go up: shrinking would cut off what was built outside the new edge.
+
+## Furniture sets
+
+With the FurnitureStudio add-on you can sell furniture in sets. You set each price in the game with `/fs store setup`.
+
+* Paid sets need Vault and an economy plugin. Sets with a price of `0` work without them.
+* A set is bought once and belongs to the **player**, so it works in all their houses.
+
+See [Furniture store](add-ons/furniture-store.md).
 
 ## Cookies
 

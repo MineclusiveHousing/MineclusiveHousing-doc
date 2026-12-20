@@ -1,21 +1,21 @@
 # Carpenter
 
-Every house has a **Carpenter**: a friendly NPC labelled `[NPC] Carpenter` that helps the owner manage their house. It turns to look at players nearby.
+Every house has a **Carpenter**: a friendly NPC labelled `[NPC] Carpenter` that helps the owner manage their house. It can turn to look at players nearby (off by default).
 
 ## For players
 
 **Right-click the Carpenter** in your own house to open the **Carpenter Menu**:
 
-| Button | Does |
-| --- | --- |
-| Housing Menu | Open the Housing Menu |
-| Themes | Change your island's theme |
-| House Settings | Time, max players, name, plot size and more |
-| Visiting Rules | Choose who may visit |
-| Jukebox | Music for your house (VIP) |
-| Building Tips | A book with tips for building and getting visitors |
+| Button              | Does                                                                |
+| ------------------- | ------------------------------------------------------------------- |
+| Housing Menu        | Open the Housing Menu                                               |
+| Themes              | Change your island's theme                                          |
+| House Settings      | Time, max players, name, plot size and more                         |
+| Visiting Rules      | Choose who may visit                                                |
+| Jukebox             | Music for your house (VIP)                                          |
+| Building Tips       | A book with tips for building and getting visitors                  |
 | Move Carpenter Here | Move it to where you stand (stand on the ground, inside your house) |
-| Remove Carpenter | Take it out of your house; click twice to confirm |
+| Remove Carpenter    | Take it out of your house; click twice to confirm                   |
 
 Other players who click your Carpenter are told it only works for you.
 
@@ -38,15 +38,17 @@ The spot is remembered for each house, and the Carpenter only exists while the h
 ```yaml
 carpenter:
   enabled: true
+  look: false
   name: "&8[NPC] &aCarpenter"
   skin: ""
 ```
 
-| Key | Default | Meaning |
-| --- | --- | --- |
-| `enabled` | `true` | Turn the Carpenter on or off for every house |
-| `name` | `&8[NPC] &aCarpenter` | Label above its head |
-| `skin` | `""` | A Minecraft player name whose skin it wears. Empty uses the default skin. |
+| Key       | Default               | Meaning                                                                                     |
+| --------- | --------------------- | ------------------------------------------------------------------------------------------- |
+| `enabled` | `true`                | Turn the Carpenter on or off for every house                                                |
+| `look`    | `false`               | Turn its head to watch nearby players. When `false`, it keeps facing the way it was placed. |
+| `name`    | `&8[NPC] &aCarpenter` | Label above its head                                                                        |
+| `skin`    | `""`                  | A Minecraft player name whose skin it wears. Empty uses the default skin.                   |
 
 `messages.yml`, under `carpenter`:
 
