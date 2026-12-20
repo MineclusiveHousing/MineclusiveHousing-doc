@@ -35,17 +35,41 @@ Lava, fire, portals, TNT, command blocks and other dangerous blocks can't be use
 
 | Command                                     | Does                                                               |
 | ------------------------------------------- | ------------------------------------------------------------------ |
-| `/housing world tp <name> [edit\|readonly]` | Load a template world and go there                                 |
-| `/housing world list` · `save` · `unsave`   | List templates, save edits, discard edits                          |
-| `/housing create template <name>`           | Register the world you stand in as a template                      |
-| `/housing create theme <name>`              | Register a template as a theme                                     |
-| `/housing theme list` · `scan`              | List or rescan themes                                              |
-| `/housing theme dummy`                      | Show or hide the spawn and Carpenter stand-ins in a template world |
-| `/housing theme set spawn\|carpenter`       | Move the theme's spawn or Carpenter spot to where you stand        |
-| `/housing remove template\|theme <name>`    | Remove one                                                         |
+| `/housing world tp <name> [edit\|readonly]` | Open a template world and go there. Read-only if you give no mode. |
+| `/housing world import <name>`              | Open a world that is not a theme yet, in edit mode                 |
+| `/housing theme ...`                        | Make and manage themes, see below                                  |
+| `/housing npc ...`                          | Lobby NPCs, see [NPCs](npcs.md)                                    |
 | `/housing debug data\|light`                | Debug information                                                  |
 | `/housing reload`                           | Reload config, messages, menus, themes and NPCs                    |
-| `/housing npc ...`                          | Lobby NPCs, see [NPCs](npcs.md)                                    |
+
+### Themes
+
+The full guide is on the [Themes](themes.md) page.
+
+| Command                               | Does                                                                                                  | Needs edit mode |
+| ------------------------------------- | ----------------------------------------------------------------------------------------------------- | --------------- |
+| `/housing theme list`                 | List themes, world folders that are not themes yet, and which are open                                | no              |
+| `/housing theme create <name>`        | Set up the plot, biome, sky and weather of the template you are in                                    | yes             |
+| `/housing theme register <name>`      | Quick setup with an automatic spawn and plot                                                          | yes             |
+| `/housing theme set spawn\|carpenter` | Move the theme's spawn or Carpenter spot to where you stand                                           | yes             |
+| `/housing theme dummy`                | Show or hide the spawn and Carpenter stand-ins                                                        | no              |
+| `/housing theme save`                 | Finish the theme setup you are in. Otherwise, save the template and send everyone in it to the lobby. | yes             |
+| `/housing theme unsave`               | Go back to the lobby without saving                                                                   | no              |
+| `/housing theme cancel`               | Stop the theme setup you are in                                                                       | no              |
+| `/housing theme remove <name>`        | Remove a theme. Its world folder stays.                                                               | no              |
+| `/housing theme scan`                 | Look for new themes on disk                                                                           | no              |
+
+### Moved commands
+
+These old commands no longer work. They only tell you the new one.
+
+| Old                                                | New                                       |
+| -------------------------------------------------- | ----------------------------------------- |
+| `/housing world list` · `save` · `unsave`          | `/housing theme list` · `save` · `unsave` |
+| `/housing create theme <name>`                     | `/housing theme create <name>`            |
+| `/housing create theme save` · `cancel`            | `/housing theme save` · `cancel`          |
+| `/housing create template <name>`                  | `/housing theme register <name>`          |
+| `/housing remove theme <name>` · `template <name>` | `/housing theme remove <name>`            |
 
 ## Furniture (FurnitureStudio add-on)
 

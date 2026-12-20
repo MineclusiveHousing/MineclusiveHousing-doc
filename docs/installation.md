@@ -46,11 +46,12 @@ On a hosting panel that gives you a ready-made database, put that database's nam
 Houses are pasted from **template worlds** in `plugins/HousingPlugin/themes/<name>`. Build or copy a world there, then as an admin:
 
 ```
-/housing world tp <name> edit        load and edit it
-/housing create template <name>      register it as a template
-/housing create theme <name>         make it a theme players can pick
-/housing world save                  save and return to the lobby
+/housing world import <name>         open it in edit mode
+/housing theme create <name>         make it a theme players can pick
+/housing theme save                  save and return to the lobby
 ```
+
+In a hurry? Use `/housing theme register <name>` instead of `create`. It picks a spawn and plot for you.
 
 Set `themes.default-theme` in `config.yml` to the theme new houses start with. The full guide, including the theme editor, is on the [Themes](themes.md) page.
 

@@ -126,6 +126,16 @@ A block on a string that floats behind its player (Housing Menu → Decorations)
 | `balloons.height`                   | `3.6`            | Blocks above the player's feet                            |
 | `balloons.list`                     | list             | The balloons players can pick: `name`, `block` and `glow` |
 
+## Theme editor
+
+For admins who build [themes](themes.md).
+
+| Key                   | Default  | Meaning                                                                                                                  |
+| --------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------ |
+| `theme-editor.time`   | `sunset` | Time of day inside a template world. It stands still. Use `dawn`, `day`, `noon`, `sunset`, `night`, `midnight` or ticks. |
+| `theme-presets`       | lists    | Biomes, skies and weathers offered when creating themes                                                                  |
+| `scoreboard.template` |          | Title and lines of the Theme Editor scoreboard                                                                           |
+
 ## Display
 
 | Key                                                      | Meaning                                                             |
@@ -133,7 +143,6 @@ A block on a string that floats behind its player (Housing Menu → Decorations)
 | `sky-times.day` · `sunset` · `night`                     | World time used for each sky option                                 |
 | `action-bar.rotate` · `display-seconds` · `hide-seconds` | Build/Social reminder and rotating tips                             |
 | `scoreboard.housing` · `scoreboard.lobby`                | Scoreboard titles and lines (see [Customization](customization.md)) |
-| `theme-presets`                                          | Biomes, skies and weathers offered when creating themes             |
 | `house-tags.presets`                                     | House tag names and icons                                           |
 
 FurnitureStudio has its own config. The store settings are on the [Furniture store](add-ons/furniture-store.md#settings) page.
